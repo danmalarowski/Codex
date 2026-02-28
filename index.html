@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ISO-Aligned Project Risk Management Dashboard</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div>
+      <h1>Project Risk Management Dashboard</h1>
+      <p class="subtitle">ISO 31000-aligned governance, trend intelligence, and predictive analytics</p>
+    </div>
+    <div class="topbar-meta">
+      <span id="reportDate"></span>
+      <button id="refreshBtn">Refresh Insights</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="kpi-grid" id="kpiGrid"></section>
+
+    <section class="panel-grid">
+      <article class="panel chart-panel">
+        <header>
+          <h2>Portfolio Risk Exposure Trend</h2>
+          <p>12-month weighted exposure with confidence overlay</p>
+        </header>
+        <canvas id="exposureChart" width="900" height="320" aria-label="Exposure trend chart"></canvas>
+      </article>
+
+      <article class="panel chart-panel">
+        <header>
+          <h2>Heatmap by Likelihood × Impact</h2>
+          <p>Residual-risk concentration across program workstreams</p>
+        </header>
+        <div id="heatmap" class="heatmap"></div>
+      </article>
+    </section>
+
+    <section class="panel-grid">
+      <article class="panel">
+        <header>
+          <h2>ISO 31000 Control Alignment</h2>
+          <p>Coverage by framework principle and implementation maturity</p>
+        </header>
+        <div id="isoAlignment" class="iso-alignment"></div>
+      </article>
+
+      <article class="panel">
+        <header>
+          <h2>Top Emerging Risks</h2>
+          <p>Signals prioritized by velocity, interdependency, and control readiness</p>
+        </header>
+        <table>
+          <thead>
+            <tr>
+              <th>Risk Event</th>
+              <th>Trend</th>
+              <th>Velocity</th>
+              <th>Residual Score</th>
+              <th>ETA to Breach</th>
+            </tr>
+          </thead>
+          <tbody id="riskTable"></tbody>
+        </table>
+      </article>
+    </section>
+
+    <section class="panel">
+      <header>
+        <h2>Analytical Narrative</h2>
+        <p>Automatic insight synthesis for executive and PMO steering committees</p>
+      </header>
+      <ul id="insightList" class="insights"></ul>
+    </section>
+  </main>
+
+  <script src="dashboard.js"></script>
+</body>
+</html>
